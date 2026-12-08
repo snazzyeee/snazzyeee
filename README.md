@@ -1,6 +1,6 @@
 # Sudhanshu Pendalwar
 
-I build market analytics tools, web applications, Luau scripts for Roblox experiences and video automation/ editing pipelines with Python and TypeScript. My work includes a custom canvas charting engine, tools for producing, clipping and captioning multilingual long-form gameplay videos as well as a little bit of Godot engine experimentation.
+I build market analytics tools, web applications, Luau scripts for Roblox experiences and video automation/ editing pipelines. My work includes a custom canvas charting engine, tools for producing, clipping and captioning multilingual long-form gameplay videos as well as a little bit of Godot engine experimentation.
 
 ## Main projects
 
