@@ -26,7 +26,7 @@ Builds Shorts from longer videos with speech recognition, clip selection, captio
   `Next.js` · `TypeScript` · `Prisma` · `React Three Fiber`
 
 - **Roblox Story Video Pipeline** *(private source)*: Turns story scripts into narrated, captioned Roblox-style animated videos, with procedural Blender scenes, word-timed actions, and a browser workspace for cast, storyboard, and render review. [Find outputs here](https://youtube.com/@rarebooty14)
-  `Python` · `Blender` · `Speech synthesis` · `Whisper` · `FFmpeg`
+ `Python` · `Blender` · `Speech synthesis` · `Whisper` · `FFmpeg`
 
 - **[PhishGuard](https://github.com/snazzyeee/phishguard)**: An interactive data-structures demo that visualises a circular queue and explains rule-based email threat scores.  
   `JavaScript` · `HTML/CSS` · [Live demo](https://phish-guard-delta-plum.vercel.app)
