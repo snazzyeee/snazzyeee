@@ -16,8 +16,9 @@ Uses Google Sheets as the shared record, with domain permissions and attendance 
 Recreating traversal systems including web swinging, zip movement, and wall and ceiling crawling, with asset-conversion tooling and automated synthetic regression tests. The rooftop mission slice requires locally supplied original game assets; the public code and synthetic tests contain no game files.  
 `Godot 4` · `GDScript` · `Python` · `CI`
 
-**[Roblox Story Video Pipeline](https://youtube.com/@rarebooty14)** *(private repo)*: Turns story scripts into narrated, captioned Roblox-style animated videos, with procedural Blender scenes, word-timed actions, and a browser workspace for cast, storyboard, and render review. [Find outputs here](https://youtube.com/@rarebooty14)
- `Python` · `Blender` · `Speech synthesis` · `Whisper` · `FFmpeg`
+**[Roblox Story Video Pipeline](https://youtube.com/@rarebooty14)**: Animated story shorts and music videos, made locally in Blender · *private repo*  
+Turns story scripts into narrated, captioned Roblox-style shorts, and songs into Minecraft-style lyric videos with every word and beat timed to the track. Includes a searchable library of 147 procedural 3D sets, word-timed character actions, automatic scene checks before each render, re-rendering of only the frames that changed, and a browser workspace for cast, storyboard, and render review. [Watch the videos](https://youtube.com/@rarebooty14)  
+`Python` · `Blender` · `Speech synthesis` · `Whisper` · `FFmpeg`
 
 **PNDLWR Engine**: Local video editing and captioned Shorts · *private repo*  
 Builds Shorts (clips and edits) from longer videos with speech recognition, clip selection, **caption review** via interactive cards, and FFmpeg rendering. Preserves spoken Hindi as Roman Hinglish rather than translating it into English. Also supports whole-match gameplay edits, with an AI video workflow in development.  
